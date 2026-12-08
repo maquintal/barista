@@ -5,6 +5,7 @@ Créer une fiche par grain ou par lot, puis y conserver les essais dans l'ordre.
 ## Fiches
 
 - [Kirkland Espresso](kirkland-espresso.md) — premier grain en cours de réglage.
+- [Café-Vrac Mélange What's Up](cafe-vrac-whats-up.md) — prochain grain à essayer.
 
 ## Ajouter un nouveau grain
 
