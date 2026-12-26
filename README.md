@@ -17,6 +17,7 @@ Ce dépôt est mon carnet de référence pour comprendre et améliorer mes extra
 - [Fiches des grains et modèle](grains/README.md)
 - [Premier grain : Kirkland Espresso](grains/kirkland-espresso.md)
 - [Prochain grain : Café-Vrac Mélange What's Up](grains/cafe-vrac-whats-up.md)
+- [MLLE Café Le Country](grains/mlle-cafe-country.md)
 
 ## Façon de travailler
 
